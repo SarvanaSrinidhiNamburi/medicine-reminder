@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/medicine-reminder/static/js/main.598d5611.js",
+    "index.html": "/medicine-reminder/index.html",
+    "main.598d5611.js.map": "/medicine-reminder/static/js/main.598d5611.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.598d5611.js"
+  ]
+}
